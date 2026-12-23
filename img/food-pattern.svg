@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#FFFFFF"/>
+      <circle cx="10" cy="10" r="3.2" fill="#151515"/>
+    </pattern>
+    <pattern id="dotsInv" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#151515"/>
+      <circle cx="11" cy="11" r="2.6" fill="#FFFFFF"/>
+    </pattern>
+    <pattern id="stripes" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="24" height="24" fill="#FFFFFF"/>
+      <rect width="11" height="24" fill="#151515"/>
+    </pattern>
+    <pattern id="tri" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#6FA8A0"/>
+      <path d="M12 4 L20 18 L4 18 Z" fill="#FFFFFF" opacity="0.9"/>
+    </pattern>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#E5A834"/>
+      <path d="M0 0H16V16" fill="none" stroke="#151515" stroke-width="1.4" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- linha 1 -->
+  <rect x="0" y="0" width="200" height="200" fill="#E5A834"/>
+  <rect x="200" y="0" width="200" height="200" fill="url(#dots)"/>
+  <rect x="400" y="0" width="200" height="200" fill="url(#tri)"/>
+
+  <!-- linha 2 -->
+  <rect x="0" y="200" width="200" height="200" fill="url(#dotsInv)"/>
+  <rect x="200" y="200" width="200" height="200" fill="#FFFFFF"/>
+  <circle cx="300" cy="300" r="92" fill="#151515"/>
+  <rect x="400" y="200" width="200" height="200" fill="url(#stripes)"/>
+
+  <!-- linha 3 -->
+  <rect x="0" y="400" width="200" height="200" fill="url(#stripes)"/>
+  <rect x="200" y="400" width="200" height="200" fill="#6FA8A0"/>
+  <path d="M200 600 A200 200 0 0 1 400 400 L400 600 Z" fill="#151515"/>
+  <rect x="400" y="400" width="200" height="200" fill="url(#grid)"/>
+
+  <!-- formas soltas -->
+  <path d="M0 200 A100 100 0 0 0 100 100 L0 100 Z" fill="#151515"/>
+  <circle cx="500" cy="300" r="46" fill="#E5A834" stroke="#151515" stroke-width="6"/>
+  <path d="M200 0 L260 0 L200 60 Z" fill="#151515"/>
+</svg>

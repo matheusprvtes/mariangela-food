@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 48" width="480" height="48">
+  <defs>
+    <pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#FFFFFF"/>
+      <circle cx="6" cy="6" r="2.2" fill="#151515"/>
+    </pattern>
+    <pattern id="s" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="14" fill="#FFFFFF"/>
+      <rect width="6.5" height="14" fill="#151515"/>
+    </pattern>
+    <pattern id="t" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#6FA8A0"/>
+      <path d="M8 3 L13 12 L3 12 Z" fill="#FFFFFF"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="80" height="48" fill="#E5A834"/>
+  <rect x="80" y="0" width="80" height="48" fill="url(#d)"/>
+  <rect x="160" y="0" width="80" height="48" fill="#151515"/>
+  <circle cx="200" cy="48" r="24" fill="#FFFFFF"/>
+  <rect x="240" y="0" width="80" height="48" fill="url(#s)"/>
+  <rect x="320" y="0" width="80" height="48" fill="url(#t)"/>
+  <rect x="400" y="0" width="80" height="48" fill="#FFFFFF"/>
+  <circle cx="440" cy="24" r="16" fill="#E5A834" stroke="#151515" stroke-width="4"/>
+</svg>
