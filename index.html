@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#151515">
+    <meta name="color-scheme" content="light">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Mariangela Food</title>
+    <meta name="description" content="Peça no app do Mariangela Food e retire sem fila: salgados, tortinhas, doces, combos e encomendas de festa.">
+
+    <!-- Instalação na tela inicial (PWA) -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Mariangela Food">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+
+    <link rel="preload" href="fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <!-- Painel lateral só em telas grandes (apresentação no computador) -->
+    <aside class="desk-info" aria-hidden="true">
+        <img src="img/food-m.png" alt="" width="231" height="61">
+        <h2>App Mariangela Food</h2>
+        <p>Protótipo navegável do app de pedidos para <b>retirada</b>. Abra no celular para a experiência completa.</p>
+        <ul>
+            <li>Peça e retire sem fila</li>
+            <li>Cupons e pontos Meu Food</li>
+            <li>Encomendas com horário agendado</li>
+        </ul>
+        <small>Dados de exemplo · nenhum pagamento é cobrado</small>
+    </aside>
+
+    <div id="app" class="app">
+        <main id="view" class="view"></main>
+
+        <!-- Barra da sacola -->
+        <button type="button" id="cartbar" class="cartbar" data-go="#/sacola" hidden>
+            <span class="cartbar-bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cartbar-count">0</span></span>
+            <span class="cartbar-label">Ver sacola</span>
+            <span class="cartbar-total">R$ 0,00</span>
+            <svg class="cartbar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+
+        <!-- Barra de abas -->
+        <nav id="tabbar" class="tabbar" aria-label="Navegação principal" hidden>
+            <button type="button" data-tab="inicio"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></span>Início</button>
+            <button type="button" data-tab="cupons"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16a1 1 0 0 1 1 1v3a2 2 0 0 0 0 4v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a2 2 0 0 0 0-4V7a1 1 0 0 1 1-1z"/><path d="M15 6v2.5M15 10.8v2.4M15 15.5V18"/></svg></span>Cupons</button>
+            <button type="button" data-tab="meufood"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m12 6.2 1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z"/><path d="M8.5 14 7 21l5-2.5 5 2.5-1.5-7"/></svg></span>Meu Food</button>
+            <button type="button" data-tab="conta"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Minha conta</button>
+        </nav>
+
+        <!-- 1 · Loading (splash) -->
+        <div id="splash" class="splash" role="status" aria-label="Carregando Mariangela Food">
+            <div class="splash-art" aria-hidden="true"></div>
+            <img class="splash-logo" src="img/food-m.png" alt="" width="231" height="61">
+            <p class="splash-name">Mariangela <b>Food</b></p>
+            <p class="splash-tag">O sabor Mariangela no seu dia a dia</p>
+            <span class="splash-bar" aria-hidden="true"><span></span></span>
+        </div>
+    </div>
+
+    <noscript><p class="noscript">Ative o JavaScript para usar o app do Mariangela Food.</p></noscript>
+
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/screens-shop.js"></script>
+    <script src="js/screens-account.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
